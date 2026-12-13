@@ -242,7 +242,9 @@ UniqueId=66c1dc48-8f44-478f-9d0e-c241173bc419
 Description=Desarrollo
 AllowFabrication=0
 ParameterCount=0
-VariationCount=0
+VariationCount=2
+Variation1=Designator=R701|UniqueId=\YUXZXZVG\OIDFPTEV|Kind=1|AlternatePart=
+Variation2=Designator=R710|UniqueId=\YUXZXZVG\XKZGZZNF|Kind=1|AlternatePart=
 ParamVariationCount=0
 
 [Parameter1]
