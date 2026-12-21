@@ -85,23 +85,6 @@ GenerateClassCluster=0
 DocumentUniqueId=
 
 [Document3]
-DocumentPath=..\..\..\Users\Gustavo\Downloads\PDM.PcbDoc
-AnnotationEnabled=1
-AnnotateStartValue=1
-AnnotationIndexControlEnabled=0
-AnnotateSuffix=
-AnnotateScope=All
-AnnotateOrder=-1
-DoLibraryUpdate=1
-DoDatabaseUpdate=1
-ClassGenCCAutoEnabled=1
-ClassGenCCAutoRoomEnabled=0
-ClassGenNCAutoScope=None
-DItemRevisionGUID=
-GenerateClassCluster=0
-DocumentUniqueId=JSNKNXIJ
-
-[Document4]
 DocumentPath=SCH\Protection_Stage.SchDoc
 AnnotationEnabled=1
 AnnotateStartValue=200
@@ -118,7 +101,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=QJGIVSRD
 
-[Document5]
+[Document4]
 DocumentPath=SCH\INA.SchDoc
 AnnotationEnabled=1
 AnnotateStartValue=300
@@ -135,7 +118,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=EUBHLNZM
 
-[Document6]
+[Document5]
 DocumentPath=SCH\HVD.SchDoc
 AnnotationEnabled=1
 AnnotateStartValue=400
@@ -152,7 +135,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=UPYUVIIK
 
-[Document7]
+[Document6]
 DocumentPath=SCH\LED_CLUSTER.SchDoc
 AnnotationEnabled=1
 AnnotateStartValue=500
@@ -169,7 +152,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=DHCXWBVU
 
-[Document8]
+[Document7]
 DocumentPath=SCH\Optoisolators.SchDoc
 AnnotationEnabled=1
 AnnotateStartValue=600
@@ -186,7 +169,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=BLWKVPVP
 
-[Document9]
+[Document8]
 DocumentPath=SCH\Connectors.SchDoc
 AnnotationEnabled=1
 AnnotateStartValue=700
@@ -203,7 +186,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=RDVMLMRI
 
-[Document10]
+[Document9]
 DocumentPath=SCH\PSU.SchDoc
 AnnotationEnabled=1
 AnnotateStartValue=800
@@ -220,7 +203,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=QSFGJRIS
 
-[Document11]
+[Document10]
 DocumentPath=SCH\ECU.SchDoc
 AnnotationEnabled=1
 AnnotateStartValue=900
@@ -236,6 +219,23 @@ ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=NBRRILWD
+
+[Document11]
+DocumentPath=LAY\PDM.PcbDoc
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=JSNKNXIJ
 
 [ProjectVariant1]
 UniqueId=66c1dc48-8f44-478f-9d0e-c241173bc419
