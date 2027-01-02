@@ -243,9 +243,9 @@ Description=Desarrollo
 AllowFabrication=0
 ParameterCount=0
 VariationCount=3
-Variation1=Designator=R701|UniqueId=\YUXZXZVG\OIDFPTEV|Kind=1|AlternatePart=
-Variation2=Designator=R710|UniqueId=\YUXZXZVG\XKZGZZNF|Kind=1|AlternatePart=
-Variation3=Designator=R?|UniqueId=\YUXZXZVG\VFISHCCK|Kind=1|AlternatePart=
+Variation1=Designator=R901|UniqueId=\YUXZXZVG\OIDFPTEV|Kind=1|AlternatePart=
+Variation2=Designator=R910|UniqueId=\YUXZXZVG\XKZGZZNF|Kind=1|AlternatePart=
+Variation3=Designator=R929|UniqueId=\YUXZXZVG\VFISHCCK|Kind=1|AlternatePart=
 ParamVariationCount=0
 
 [Parameter1]
